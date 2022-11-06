@@ -3,3 +3,5 @@
 [ESLint 상세 설정 가이드](https://www.daleseo.com/eslint-config/)
 
 [Prettier Rules](https://prettier.io/docs/en/options.html)
+
+[ESLint 조금 더 잘 활용하기](https://tech.kakao.com/2019/12/05/make-better-use-of-eslint/)
